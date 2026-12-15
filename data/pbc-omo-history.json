@@ -1198,5 +1198,17 @@
         "amount": 3190
       }
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "operations": [
+      {
+        "instrument": "隔夜逆回购",
+        "tenorLabel": "隔夜",
+        "tenorDays": 1,
+        "rate": null,
+        "amount": 1815
+      }
+    ]
   }
 ]
