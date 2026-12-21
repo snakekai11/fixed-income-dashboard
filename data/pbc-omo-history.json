@@ -1222,5 +1222,41 @@
         "amount": 535
       }
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "operations": [
+      {
+        "instrument": "隔夜逆回购",
+        "tenorLabel": "隔夜",
+        "tenorDays": 1,
+        "rate": null,
+        "amount": 2625
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "operations": [
+      {
+        "instrument": "隔夜逆回购",
+        "tenorLabel": "隔夜",
+        "tenorDays": 1,
+        "rate": null,
+        "amount": 2465
+      }
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "operations": [
+      {
+        "instrument": "隔夜逆回购",
+        "tenorLabel": "隔夜",
+        "tenorDays": 1,
+        "rate": null,
+        "amount": 3960
+      }
+    ]
   }
 ]
