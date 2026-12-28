@@ -1258,5 +1258,65 @@
         "amount": 3960
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "operations": [
+      {
+        "instrument": "隔夜逆回购",
+        "tenorLabel": "隔夜",
+        "tenorDays": 1,
+        "rate": null,
+        "amount": 2470
+      }
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "operations": [
+      {
+        "instrument": "隔夜逆回购",
+        "tenorLabel": "隔夜",
+        "tenorDays": 1,
+        "rate": null,
+        "amount": 1170
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "operations": [
+      {
+        "instrument": "隔夜逆回购",
+        "tenorLabel": "隔夜",
+        "tenorDays": 1,
+        "rate": null,
+        "amount": 585
+      }
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "operations": [
+      {
+        "instrument": "隔夜逆回购",
+        "tenorLabel": "隔夜",
+        "tenorDays": 1,
+        "rate": null,
+        "amount": 180
+      }
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "operations": [
+      {
+        "instrument": "隔夜逆回购",
+        "tenorLabel": "隔夜",
+        "tenorDays": 1,
+        "rate": null,
+        "amount": 560
+      }
+    ]
   }
 ]
